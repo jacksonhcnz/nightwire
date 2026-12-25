@@ -1,1 +1,1 @@
-README
+Nightwire is a 2D stealth game for the 3DS in which you play Juno, a night-shift electrician who recovers stolen inventions by sneaking through guarded buildings on the top screen while hacking and rewiring them by touch on the bottom.
